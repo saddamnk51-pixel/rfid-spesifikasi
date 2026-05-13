@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RFID Tech Specification – 4 October 2023</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin:0;
+        background:#f1f5f9;
+        color:#1f2937;
+        line-height:1.8;
+    }
+
+    header{
+        background:#1e88e5;
+        color:white;
+        padding:30px;
+        text-align:center;
+    }
+
+    .container{
+        max-width:900px;
+        margin:auto;
+        padding:20px;
+    }
+
+    .card{
+        background:white;
+        padding:22px;
+        margin:18px 0;
+        border-radius:12px;
+        box-shadow:0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    h2{
+        color:#1e88e5;
+    }
+
+    footer{
+        text-align:center;
+        padding:15px;
+        background:#e5e7eb;
+        margin-top:20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>RFID Tech Specification</h1>
+    <p>4 October 2023</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Pengantar Website</h2>
+        <p>
+            Website ini dibuat sebagai dokumentasi teknis yang menjelaskan spesifikasi dan cara kerja teknologi RFID (Radio Frequency Identification) menggunakan modul MFRC522. 
+            Sistem ini merupakan salah satu teknologi identifikasi otomatis modern yang memungkinkan pembacaan data tanpa kontak fisik langsung antara kartu dan perangkat pembaca.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Modul RFID MFRC522</h2>
+        <p>
+            Modul MFRC522 adalah perangkat pembaca dan penulis RFID yang bekerja pada frekuensi 13,56 MHz dan menggunakan komunikasi SPI sebagai antarmuka utama. 
+            Modul ini sering digunakan dalam berbagai proyek elektronik seperti sistem absensi digital, kontrol akses pintu otomatis, hingga sistem identifikasi barang dan objek.
+            Dengan dukungan kartu seperti Mifare Classic, Mifare Ultralight, dan NTAG, modul ini menjadi pilihan populer dalam dunia pendidikan dan industri.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Spesifikasi Teknis</h2>
+        <p>
+            Modul MFRC522 dirancang untuk bekerja pada tegangan operasi 3.3V, sehingga sangat penting untuk tidak menghubungkannya ke sumber 5V karena dapat menyebabkan kerusakan permanen pada perangkat.
+            Modul ini memiliki kemampuan komunikasi data melalui SPI dengan kecepatan hingga 10 Mbps. 
+            Dalam kondisi ideal, modul ini mampu membaca kartu RFID pada jarak sekitar 3 hingga 5 cm tergantung jenis kartu, antena, dan lingkungan penggunaan.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Cara Kerja RFID</h2>
+        <p>
+            Cara kerja sistem RFID MFRC522 dimulai saat modul reader menghasilkan medan elektromagnetik dengan frekuensi 13,56 MHz melalui antena yang terpasang pada papan sirkuit. 
+            Ketika kartu RFID atau tag memasuki area jangkauan sekitar ≤ 4 cm, kartu tersebut akan menangkap energi dari medan tersebut tanpa memerlukan sumber daya baterai.
+        </p>
+
+        <p>
+            Energi yang diterima kemudian digunakan untuk mengaktifkan chip di dalam kartu sehingga dapat mengakses data yang tersimpan. 
+            Setelah aktif, kartu mengirimkan data kembali ke reader dengan cara memodulasi sinyal radio yang dipantulkan. 
+            Reader kemudian menerima sinyal tersebut, menguraikannya, dan meneruskan data ke mikrokontroler melalui antarmuka SPI untuk diproses lebih lanjut.
+        </p>
+
+        <p>
+            Seluruh proses komunikasi ini berlangsung sangat cepat, dengan waktu respons kurang dari 3 detik dan tingkat akurasi pembacaan mencapai 100% selama kartu berada dalam jangkauan medan elektromagnetik yang stabil.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Kesimpulan</h2>
+        <p>
+            Teknologi RFID berbasis MFRC522 merupakan solusi identifikasi modern yang efisien, cepat, dan tidak memerlukan kontak fisik langsung. 
+            Sistem ini sangat cocok digunakan pada berbagai bidang seperti keamanan, pendidikan, industri, dan sistem otomatisasi karena memiliki tingkat keandalan dan akurasi yang tinggi.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2023 RFID Tech Specification
+</footer>
+
+</body>
+</html>
